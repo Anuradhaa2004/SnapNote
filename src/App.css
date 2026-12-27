@@ -1,0 +1,136 @@
+.light {
+  background-color: white;
+  color: black;
+  min-height: 100vh;
+}
+
+.dark {
+  background-color: #212529;
+  color: white;
+  min-height: 100vh;
+}
+
+.purple {
+  background-color: #a080dd;
+  color: rgb(29, 1, 36);
+  min-height: 100vh;
+}
+
+.about-accordion-dark .accordion-item {
+  border-color: #495057;
+  background-color: #343a40;
+  color: #f8f9fa;
+}
+
+.about-accordion-dark .accordion-header,
+.about-accordion-dark .accordion-body {
+  background-color: #343a40;
+  color: #f8f9fa;
+}
+
+/* Purple button hover effect */
+.theme-option {
+  cursor: pointer !important;
+  transition: all 0.3s ease;
+}
+
+.theme-option:hover span {
+  background-color: white !important;
+  color: purple !important;
+}
+
+.snap-navbar-content {
+  flex-wrap: nowrap;
+}
+
+.snap-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-left: 8px;
+  padding: 8px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  /* background: transparent; */
+  color: inherit;
+}
+
+.snap-menu-toggle svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.snap-navigation-drawer,
+.snap-drawer-backdrop {
+  display: none;
+}
+
+@media (max-width: 767.98px) {
+  .snap-navbar-links {
+    display: none;
+  }
+
+  .snap-menu-toggle {
+    display: inline-flex;
+    flex: 0 0 auto;
+  }
+
+  .snap-drawer-backdrop {
+    display: block;
+    position: fixed;
+    z-index: 1040;
+    inset: 0;
+    border: 0;
+    background: rgb(0 0 0 / 45%);
+  }
+
+  .snap-navigation-drawer {
+    display: block;
+    position: fixed;
+    z-index: 1045;
+    top: 0;
+    right: 0;
+    width: min(82vw, 320px);
+    height: 100vh;
+    height: 100dvh;
+    padding: 16px;
+    overflow-y: auto;
+    background-color: #93b8dc;
+    color: inherit;
+    /* box-shadow: -8px 0 24px rgb(0 0 0 / 18%); */
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: transform 220ms ease, visibility 220ms ease;
+  }
+
+  .snap-navigation-drawer.is-open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .snap-drawer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+
+  .snap-drawer-header button {
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font-size: 1.75rem;
+    line-height: 1;
+  }
+
+  .snap-navigation-drawer .nav-link {
+    padding: 10px 0;
+  }
+}
