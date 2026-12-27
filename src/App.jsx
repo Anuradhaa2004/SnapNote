@@ -58,7 +58,7 @@ const changeTheme = (theme) => {
 
       <Routes>
         <Route path="/about" element={<About mode={mode} />} />
-        <Route path="/" element={<TextForm showAlert={showAlert} />} />
+        <Route path="/" element={<TextForm showAlert={showAlert} mode={mode} />} />
       </Routes>
       </div>
     </div>

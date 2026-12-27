@@ -47,7 +47,7 @@ const handleOnchange = (event) => {
             <button disabled={text.length===0} className="btn btn-primary mx-1 my-1" onClick={handleClearClick}>Clear Text</button>
         </div>
 
-        <div className="container my-3" style={{color: props.mode==='dark'?'white':'#042743'}}>
+        <div className="container my-3" style={{color: props.mode==='dark'?'white':'#041625'}}>
             <h2>Your text summary</h2>
             <p>{text.split(/\s+/).filter((element)=>{return element.length!==0}).length} words and {text.length} characters</p>
             <p>{0.008 *  text.split(/\s+/).filter((element)=>{return element.length!==0}).length} Minutes read</p>
